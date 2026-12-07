@@ -1,3 +1,8 @@
 # Data-Visualizations
 
-![Dashboard Preview]("C:\Users\SANJANA\Downloads\Graded Assignment 1 - 3rd Trim\Finance\Dashboard .png")
+![Finance Dashboard](assets/dashboard.png)
+
+
+<p align="center">
+  <img src="assets/dashboard.png" alt="Finance Dashboard" width="700" />
+</p>
